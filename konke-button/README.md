@@ -101,3 +101,5 @@ smartthings edge:drivers:install
 
 - 기존에 범용 Tuya 버튼류 드라이버로는 이 기기가 동작하지 않았고, 이 전용 드라이버로 정상 동작하는 것을 확인했습니다.
 - Konke 버튼의 Zigbee ID와 지원 동작은 [Blakadder Zigbee 데이터베이스](https://zigbee.blakadder.com/Konke_KPKEY.html)에도 정리되어 있습니다.
+
+테스트테스트
