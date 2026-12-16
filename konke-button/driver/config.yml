@@ -1,0 +1,4 @@
+name: 'Konke Button'
+packageKey: 'konke-button-jayn'
+permissions:
+  zigbee: {}

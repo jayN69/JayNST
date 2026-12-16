@@ -1,0 +1,11 @@
+zigbeeManufacturer:
+  - id: Konke/3AFE280100510001
+    deviceLabel: Konke Button
+    manufacturer: Konke
+    model: 3AFE280100510001
+    deviceProfileName: konke-button
+  - id: Konke/3AFE170100510001
+    deviceLabel: Konke Button
+    manufacturer: Konke
+    model: 3AFE170100510001
+    deviceProfileName: konke-button
